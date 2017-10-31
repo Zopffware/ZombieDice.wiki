@@ -7,4 +7,5 @@ This class should be instanced as a player object.
 * .addSurvivorsCornered(int number) //Adds number to the number of survivors cornered if the number is 3 or less.
 * .clearSurvivorsCornered(int number) //Sets survivors cornered to 0.
 * .getShotsFired() //Returns the number of shots fired as an int.
-* .setShotsFired(int number) //Sets the number of shots fired to number.
+* .addShotsFired(int number) //Adds number to the number of shots fired.
+* .resetShotsFired() //Sets the number of shots fired to 0.
